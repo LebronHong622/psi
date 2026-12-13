@@ -23,7 +23,7 @@ export default defineConfig({
     },
     rollupOptions: {
       // Node 内置模块与第三方依赖均不打包，保持外部引用
-      external: [...builtinModules, ...builtinModules.map((m) => `node:${m}`)],
+      external: [...builtinModules, ...builtinModules.map((m) => `node:${m}`), "dotenv/config"],
     },
   },
 });

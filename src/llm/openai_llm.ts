@@ -1,6 +1,6 @@
 
 
-import BaseLLM from '../core/base-llm.js';
+import BaseLLM from './base-llm.js';
 import { OpenAiMessage } from './type.js';
 import { OpenAI } from 'openai';
 

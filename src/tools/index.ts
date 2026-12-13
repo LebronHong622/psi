@@ -1,2 +1,3 @@
-// tools: 一切皆为工具 —— 工具定义与实现
-export {};
+export type { ToolFunction, ToolRegistry } from './type.js';
+export { default as ToolExecutor } from './tool-executor.js';
+export { search, searchDescription } from './builtin/search.js';
